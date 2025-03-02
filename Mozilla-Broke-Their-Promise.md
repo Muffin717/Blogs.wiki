@@ -32,7 +32,7 @@ Mozilla has completely removed or altered any text that included the word **"sel
 
 ## Alternatives to Firefox
 
-The terms mentioned only apply to the official products of Firefox, but since Firefox is open-source, there are some forks of it, that these terms **do not apply**.
+The terms mentioned only apply to the official products of Firefox, but since Firefox is open-source, there are some forks of it, that these terms **do not apply to**.
 
 ### Firefox-forks (Gecko Browser Engine):
 

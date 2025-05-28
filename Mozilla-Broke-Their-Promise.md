@@ -4,7 +4,7 @@ Recently, Mozilla has updated the terms and FAQ of Firefox, that completely oppo
 
 ## About Firefox Terms of Use
 
-Under the title of **"You Give Mozilla Certain Rights and Permissions"**, it is stated that by using Firefox any of your data that has been sent or imputted through Firefox can be used by Mozilla.
+Under the title of **"You Give Mozilla Certain Rights and Permissions"**, it is stated that by using Firefox any of your data that has been sent or inputted through Firefox can be used by Mozilla.
 
 ![Firefox Terms of Use](https://github.com/Muffin717/Blogs/blob/main/img/firefox_ToS.png)
 
